@@ -1,0 +1,6 @@
+@API_For_IOT_Project_HostAddress = http://localhost:5080
+
+GET {{API_For_IOT_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
